@@ -9,6 +9,7 @@ This is a time table maker application built with Node.js, Express, and MongoDB 
 
 ## Usage
 - Start the server: `npm start`
+- Create .env file
 - Start the server in development mode with auto-reload: `npm run dev`
 
 ## Dependencies
