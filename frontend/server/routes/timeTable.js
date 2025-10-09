@@ -15,7 +15,7 @@ router.get("/GetActiveTimeTables", isAuthorization, isUser, getActiveTimeTables)
 router.get("/GetInactiveTimeTables", isAuthorization, isUser, getInactiveTimeTables);
 router.get("/GetTimeTablesByCourseName/:courseName", isAuthorization, isUser, getTimeTablesByCourseName);
 router.get("/GetTimeTablesByCreatedByUser/:shift", isAuthorization, isUser, getTimeTablesByCreatedByUser);
-router.get("/GetTimeTablesByCreatedBy", isAuthorization, isUser, getTimeTablesByCreatedBy);
+router.get("/GetTimeTablesByShift", isAuthorization, isUser, getTimeTablesByShift);
 
 
 
